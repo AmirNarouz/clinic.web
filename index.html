@@ -1,0 +1,423 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>THIS IS AMIR'S WEBSITE</title>
+<style type="text/css" nonce="__CSP_NONCE__">
+    body {
+  background-image: linear-gradient(rgba(244, 234, 210, 0.75), rgba(244, 234, 210, 0.75)), url("amg/amg.pcc");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  background-color: #f4ead2;
+  font-family: Arial, sans-serif;
+  margin: 20px;
+}
+    h1 {
+        color: #2e8b57;
+    }
+    h2 {
+        color: #4682b4;
+    }
+    p {
+        font-size: 16px;
+        line-height: 1.5;
+    }
+    a {
+        color: #0878c9;
+        text-decoration: none;
+    }
+    a:hover {
+        text-decoration: underline;
+    }
+    p{
+        font-family: "Comic Sans MS", cursive, sans-serif;
+        font-style: italic;
+        font-size: 20px;
+    }
+    h1{
+        font-family: "Arial Black", Gadget, sans-serif;
+        font-size: 40px;
+        text-align: center;
+    }
+    h2{
+        font-family: "Arial Black", Gadget, sans-serif;
+        font-size: 30px;
+        text-align: center;
+    }
+    table {
+        border:12px #4682b4;
+    }
+    tr {
+        background-color: bisque;
+    }
+    h1{
+        position: fixed;
+        top :0px;
+        right :1px;
+    }
+    h3{
+        color: rgb(255, 0, 55);
+    }
+
+    /* Login-only rules; the original website styles above stay unchanged. */
+    .login-panel {
+        max-width: 560px;
+        margin: 55px auto;
+        padding: 24px;
+        border: 1px solid #d7cdae;
+        background: rgba(244, 234, 210, 0.94);
+    }
+    .login-panel h1 {
+        position: static;
+        top: auto;
+        right: auto;
+    }
+    .login-panel label {
+        display: inline-block;
+        margin: 6px 0;
+    }
+    .login-panel input {
+        margin: 5px 3px;
+    }
+    #auth-message, #booking-message {
+        font-family: Arial, sans-serif;
+        font-style: normal;
+        font-size: 15px;
+    }
+    #auth-message.error, #booking-message.error { color: #a32626; }
+    #auth-message.success, #booking-message.success { color: #2e8b57; }
+    #admin-dashboard table { width: 100%; }
+    #admin-dashboard td { max-width: 250px; overflow-wrap: anywhere; }
+</style>
+</head>
+<body>
+<section id="login-gate" class="login-panel">
+    <h1>THIS IS AMIR'S WEBSITE</h1>
+    <h2>Login before entering the website</h2>
+    <form id="auth-form" novalidate>
+        <div id="register-fields" hidden>
+            name: <input id="name" name="name" type="text" placeholder="enter your name" maxlength="80"><br/>
+            username: <input id="username" name="username" type="text" placeholder="choose your username" minlength="3" maxlength="30" pattern="[A-Za-z0-9._-]{3,30}"><br/>
+            email: <input id="email" name="email" type="email" placeholder="enter your email"><br/>
+        </div>
+        <div id="login-fields">
+            username or email: <input id="identifier" name="identifier" type="text" placeholder="enter your username or email" autocomplete="username" required/><br/>
+        </div>
+        password: <input id="password" name="password" type="password" placeholder="enter your password" autocomplete="current-password" minlength="12" maxlength="128" required/>
+        <button id="password-toggle" type="button">show password</button><br/>
+        <input id="login-button" type="submit" value="login"/>
+        <input id="signup-button" type="button" value="sign up"/>
+    </form>
+    <p id="auth-message" role="status" aria-live="polite"></p>
+    <a href="tel:25112007">for support call 25112007</a>
+</section>
+
+<div id="website" hidden>
+<h1>Dr/Amir</h1>
+<h2><i>Dr/Amir</i></h2> 
+</br>
+<h2>veterinarian</h2>
+<p>
+    we can check on all you animals your have to make sure they all with good health and make you happy
+</p>
+<a href="#take-a-date">click here to take a date</a>
+<hr/>
+<form id="appointment-form" method="post">
+kind of animal you have
+<br/>
+<input type="radio" name="animal" value="birds" required/>birds
+<input type="radio" name="animal" value="two leg animal"/>two leg animal
+<input type="radio" name="animal" value="four leg animal"/>four leg animal
+<br/>
+animal age
+<br/>
+<select name="age" required>
+    <option value="0-1">0-1</option>
+    <option value="1-3">1-3</option>
+    <option value="3-5">3-5</option>
+    <option value="5-10">5-10</option>
+    <option value="10+">10+</option>
+</select>
+<br/>
+commens:
+<br/>
+<textarea name="commens" rows="5" cols="30" placeholder="enter your commens here"></textarea>
+<br/>
+<input type="submit" value="send"/>
+<input type="reset" value="reset"/>
+</form>
+<p id="booking-message" role="status" aria-live="polite"></p>
+<table border=5 cellpadding="15px">
+    <tr>
+        <th colspan="3">prices</th>
+    </tr>
+<tr>
+    <th>birds</th>
+    <th>two leg animal</th>
+    <th>four leg animal</th>
+</tr>
+<tr>
+<td>150$</td>
+<td>200$</td>
+<td>300$</td>
+</tr>
+</table>
+<table border=4 cellpadding="15px" width="18.7%">
+    <tr>
+<th>for other animals</th>
+<th>250$</th>        
+    </tr>
+</table>
+<h3>clinic locations</h3>
+<ul>
+<li>el deshashy bns</li>
+<li>6th octouber cairo</li>
+</ul>
+<center>
+<!--
+ امير ناروووزز اللي عامل الويب دهه مش ذكاء اصطناعي لا اظن باين 
+
+-->
+<p>
+    <i>for animals broken bone</i>
+        <a href="https://www.google.com/search?q=broken+bones+animals&oq=broken+bones+animals&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIICAEQABgWGB4yCAgCEAAYFhgeMggIAxAAGBYYHjIICAQQABgWGB4yCAgFEAAYFhgeMggIBhAAGBYYHj0IICAcQABgWGB4yCAgIEAAYFhgeMg0ICRAAGIYDGIAEGIoF0gEJMTQzMTJqMGo3qAIAsAIA&sourceid=chrome&source=chrome.ob&ie=UTF-8">
+             <u><b>click here</b></u>
+        </a>
+    
+</p>
+the chek is <strike> 100$</strike>75$
+<br>limited<br/>
+</center>
+</br>
+<center>
+<h3 id="take-a-date">Take a Date</h3>
+from sunday to saturday 8am to 8pm
+</br>
+    <label for="date">Choose a date:</label>
+    <input type="date" id="date" name="date" form="appointment-form" required>
+    <input type="submit" value="Submit" form="appointment-form">
+<p>
+for support call <u>25112007</u>
+</p>
+</center>
+<p>
+<i>THIS WEBSITE WAS MADE BY AMIR NAROUZ</i>
+</p>
+<img src="amg/amir.jpg" width="300px" height="500px" alt="picture for web owner amir narouz"/>
+<P>
+    <I>PHONE:01281075214</I>
+</P>
+<p>
+    for more work
+    <a href="https://www.facebook.com/amir.narouz.5">Click here</a>
+    </p>
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/kzvbWpO55q0?si=Z5HgBw3VjP7V8zQo" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <br/>
+    <p>
+        it's just hamo el mooorshedy
+    </p>
+<section id="admin-dashboard" hidden>
+    <hr/>
+    <h2>appointment requests</h2>
+    <table border="5" cellpadding="10px">
+        <thead><tr><th>username</th><th>email</th><th>animal</th><th>age</th><th>date</th><th>commens</th><th>status</th></tr></thead>
+        <tbody id="admin-appointments"></tbody>
+    </table>
+</section>
+</div>
+
+<script nonce="__CSP_NONCE__">
+// Login and sign-up before showing the original page.
+(() => {
+    const form = document.getElementById('auth-form');
+    const registerFields = document.getElementById('register-fields');
+    const loginFields = document.getElementById('login-fields');
+    const nameInput = document.getElementById('name');
+    const usernameInput = document.getElementById('username');
+    const emailInput = document.getElementById('email');
+    const identifierInput = document.getElementById('identifier');
+    const passwordInput = document.getElementById('password');
+    const message = document.getElementById('auth-message');
+    const loginButton = document.getElementById('login-button');
+    const signupButton = document.getElementById('signup-button');
+    let registering = false;
+
+    function showMessage(text, type = '') {
+        message.textContent = text;
+        message.className = type;
+    }
+    function setMode(nextMode) {
+        registering = nextMode;
+        registerFields.hidden = !registering;
+        loginFields.hidden = registering;
+        nameInput.required = registering;
+        usernameInput.required = registering;
+        emailInput.required = registering;
+        identifierInput.required = !registering;
+        passwordInput.autocomplete = registering ? 'new-password' : 'current-password';
+        loginButton.value = registering ? 'create account' : 'login';
+        signupButton.value = registering ? 'back to login' : 'sign up';
+        showMessage('');
+    }
+
+    if (window.location.protocol === 'file:') {
+        showMessage('Start the website server, then open http://localhost:3000. Account creation cannot work from a file opened directly.', 'error');
+    }
+
+    signupButton.addEventListener('click', () => setMode(!registering));
+    document.getElementById('password-toggle').addEventListener('click', (event) => {
+        const button = event.currentTarget;
+        const visible = passwordInput.type === 'text';
+        passwordInput.type = visible ? 'password' : 'text';
+        button.textContent = visible ? 'show password' : 'hide password';
+    });
+    form.addEventListener('submit', async (event) => {
+        event.preventDefault();
+        showMessage('');
+        if (window.location.protocol === 'file:') {
+            showMessage('Open http://localhost:3000 to create an account.');
+            return;
+        }
+        if (!form.reportValidity()) return;
+        if (passwordInput.value.length < 12) {
+            showMessage('Use a password with at least 12 characters.', 'error');
+            return;
+        }
+        loginButton.disabled = true;
+        const endpoint = registering ? '/api/register' : '/api/login';
+        const payload = { password: passwordInput.value };
+        if (registering) {
+            payload.name = nameInput.value.trim();
+            payload.username = usernameInput.value.trim();
+            payload.identifier = usernameInput.value.trim();
+            payload.email = emailInput.value.trim();
+        } else {
+            payload.identifier = identifierInput.value.trim();
+        }
+        try {
+            const response = await fetch(endpoint, {
+                method: 'POST', credentials: 'same-origin',
+                headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload),
+            });
+            const result = await response.json();
+            if (!response.ok) throw new Error(result.error || 'Could not sign in.');
+            showMessage(registering ? 'Account created. Opening the website…' : 'Login successful. Opening the website…', 'success');
+            window.location.replace('/');
+        } catch (error) {
+            showMessage(error.message || 'Could not connect to the server.', 'error');
+        } finally {
+            loginButton.disabled = false;
+        }
+    });
+    if (window.location.pathname === '/login') {
+        fetch('/api/me', { credentials: 'same-origin' }).then((response) => {
+            if (response.ok) window.location.replace('/');
+        }).catch(() => showMessage('Could not connect to the website server.', 'error'));
+    }
+})();
+
+// Send the original appointment form to the clinic server.
+(() => {
+    const form = document.getElementById('appointment-form');
+    const message = document.getElementById('booking-message');
+    function showMessage(text, type = '') {
+        message.textContent = text;
+        message.className = type;
+    }
+    form.addEventListener('reset', () => showMessage(''));
+    form.addEventListener('submit', async (event) => {
+        event.preventDefault();
+        showMessage('');
+        if (!form.reportValidity()) return;
+        if (event.submitter) event.submitter.disabled = true;
+        try {
+            const payload = Object.fromEntries(new FormData(form).entries());
+            const response = await fetch('/api/appointments', {
+                method: 'POST', credentials: 'same-origin',
+                headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload),
+            });
+            const result = await response.json();
+            if (response.status === 401) {
+                window.location.replace('/login');
+                return;
+            }
+            if (!response.ok) throw new Error(result.error || 'Could not send your information.');
+            form.reset();
+            showMessage('Your information was received by the clinic.', 'success');
+        } catch (error) {
+            showMessage(error.message || 'Could not send your information. Please try again.', 'error');
+        } finally {
+            if (event.submitter) event.submitter.disabled = false;
+        }
+    });
+
+    const dateInput = document.getElementById('date');
+    const parts = new Intl.DateTimeFormat('en-CA', {
+        timeZone: 'Africa/Cairo', year: 'numeric', month: '2-digit', day: '2-digit',
+    }).formatToParts(new Date());
+    const today = Object.fromEntries(parts.map((part) => [part.type, part.value]));
+    dateInput.min = `${today.year}-${today.month}-${today.day}`;
+
+    if (window.location.pathname === '/') {
+        fetch('/api/me', { credentials: 'same-origin' }).then(async (response) => {
+            if (!response.ok) {
+                window.location.replace('/login');
+                return;
+            }
+            const result = await response.json();
+            document.getElementById('login-gate').hidden = true;
+            document.getElementById('website').hidden = false;
+            if (result.user.role === 'admin') {
+                const appointmentResponse = await fetch('/api/appointments', { credentials: 'same-origin' });
+                const appointmentData = await appointmentResponse.json();
+                const dashboard = document.getElementById('admin-dashboard');
+                const tableBody = document.getElementById('admin-appointments');
+                dashboard.hidden = false;
+                for (const appointment of appointmentData.appointments) {
+                    const row = document.createElement('tr');
+                    const values = [appointment.username, appointment.customerEmail, appointment.petType, appointment.ageRange, appointment.date, appointment.notes];
+                    for (const value of values) {
+                        const cell = document.createElement('td');
+                        cell.textContent = value || '';
+                        row.append(cell);
+                    }
+                    const statusCell = document.createElement('td');
+                    const select = document.createElement('select');
+                    for (const status of ['new', 'confirmed', 'completed', 'cancelled']) {
+                        const option = document.createElement('option');
+                        option.value = status;
+                        option.textContent = status;
+                        option.selected = appointment.status === status;
+                        select.append(option);
+                    }
+                    select.addEventListener('change', async () => {
+                        select.disabled = true;
+                        try {
+                            const updateResponse = await fetch(`/api/appointments/${appointment.id}`, {
+                                method: 'PATCH', credentials: 'same-origin',
+                                headers: { 'Content-Type': 'application/json' },
+                                body: JSON.stringify({ status: select.value }),
+                            });
+                            if (!updateResponse.ok) throw new Error('Could not update the appointment.');
+                        } catch (error) {
+                            window.alert(error.message);
+                            select.value = appointment.status;
+                        } finally {
+                            select.disabled = false;
+                        }
+                    });
+                    statusCell.append(select);
+                    row.append(statusCell);
+                    tableBody.append(row);
+                }
+            }
+        }).catch(() => {});
+    }
+})();
+</script>
+</body>
+</html>
